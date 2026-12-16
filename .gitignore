@@ -1,0 +1,32 @@
+# secrets
+config.json
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# app data
+data/
+models/
+logs/
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+
+# misc
+*.log
+*.tsbuildinfo
+.installed.json
+.DS_Store
+Thumbs.db
+
+# script di avvio/arresto/installazione (tracciati)
+!start.bat
+!stop.bat
+!setup.bat
+!update.bat
